@@ -1,0 +1,1 @@
+做前端 UI 前先去读我的公开参考库 https://github.com/yingrunzhu369/dachang-ui-stack ，从 AGENTS.md 开始，再看 README.md 的 8 个开源前端仓库与 SOURCE.md 的核验记录。按当前需求从骨架、动效、交互、数据四层里选最适配的 1–2 个库实现，说明选型理由；只参考它们的交互手法与缓动节奏，不要照搬示例 Demo 的视觉风格，以我当前项目的配色、字体、圆角、间距和品牌调性为准，并尊重 prefers-reduced-motion。
